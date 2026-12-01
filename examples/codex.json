@@ -1,0 +1,16 @@
+{
+  "campaign": "demo-campaign",
+  "kills": 1,
+  "next_boss": 3,
+  "party_xp": 255,
+  "schema": 1,
+  "signature_index": {
+    "doppelganger|payments": [
+      "bb-0001",
+      "bb-0002"
+    ]
+  },
+  "species_encounters": {
+    "doppelganger": 2
+  }
+}
